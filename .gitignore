@@ -1,0 +1,52 @@
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# Data
+data/
+*.db
+*.sqlite3
+
+# Generated videos/images
+/data/videos/
+/data/thumbnails/
+
+# Node (if any Tauri frontend)
+node_modules/
+
+# Large binary files in shared assets (fonts, JS libs)
+# Keep the HTML docs but ignore heavy binary assets that can be re-downloaded
+docs/architecture/_shared/fonts/*.ttf
+docs/architecture/_shared/js/*.min.js
+docs/feasibility/_shared/fonts/*.ttf
+docs/feasibility/_shared/js/*.min.js
